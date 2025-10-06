@@ -1,4 +1,4 @@
-# qt_event_bus
+# qt-event-bus
 
 **Simple Qt EventBus for PySide6**  
 
